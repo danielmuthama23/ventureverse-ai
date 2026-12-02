@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: venture-verse
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: LLM_MODE
+        value: offline
+      - key: EMBED_MODE
+        value: hashing
+      - key: QDRANT_URL
+        value: :memory:
+      - key: QDRANT_COLLECTION
+        value: venture_evidence
+      - key: DEMO_MODE
+        value: true
+      - key: BAND_ENABLED
+        value: false
