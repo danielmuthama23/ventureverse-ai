@@ -11,7 +11,7 @@ services:
       - key: EMBED_MODE
         value: hashing
       - key: QDRANT_URL
-        value: :memory:
+        value: ':memory:'
       - key: QDRANT_COLLECTION
         value: venture_evidence
       - key: DEMO_MODE
